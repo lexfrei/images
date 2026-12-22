@@ -2,7 +2,7 @@
 # `keepalived` apk package. The vipalived chart used to install it at pod start
 # via `apk add`, which breaks airgapped clusters. Baking it into the image lets
 # the chart run fully offline.
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Repology reports the upstream keepalived version (e.g. 2.3.4) WITHOUT the
 # Alpine package revision, so the pin below uses apk's fuzzy `=~` operator, which
